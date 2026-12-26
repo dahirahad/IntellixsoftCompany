@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://intellixsoft.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://intellixsoft.com/#about</loc><priority>0.8</priority></url>
+  <url><loc>https://intellixsoft.com/#services</loc><priority>0.9</priority></url>
+  <url><loc>https://intellixsoft.com/#service-web</loc><priority>0.9</priority></url>
+  <url><loc>https://intellixsoft.com/#service-ml</loc><priority>0.9</priority></url>
+  <url><loc>https://intellixsoft.com/#service-marketing</loc><priority>0.8</priority></url>
+  <url><loc>https://intellixsoft.com/#service-design</loc><priority>0.8</priority></url>
+  <url><loc>https://intellixsoft.com/#service-youtube</loc><priority>0.8</priority></url>
+  <url><loc>https://intellixsoft.com/#service-facebook</loc><priority>0.8</priority></url>
+  <url><loc>https://intellixsoft.com/#work</loc><priority>0.8</priority></url>
+  <url><loc>https://intellixsoft.com/#team</loc><priority>0.7</priority></url>
+  <url><loc>https://intellixsoft.com/#contact</loc><priority>0.9</priority></url>
+  <url><loc>https://intellixsoft.com/#privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://intellixsoft.com/#terms</loc><priority>0.3</priority></url>
+</urlset>
